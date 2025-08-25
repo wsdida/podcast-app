@@ -1,0 +1,39 @@
+### POST register user
+POST {{podcast}}/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "email": "admin@admin.com",
+  "password": "admin111"
+}
+### POST login user
+POST {{podcast}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@admin.com",
+  "password": "admin111"
+}
+
+### GET refresh token
+GET {{podcast}}/api/auth/refresh?refreshToken=eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NDcwMzI2MCwiZXhwIjoxNzU1MzA4MDYwfQ.8_QOQTcAjUp-HZaEBxJuTzkJ50uXJrlaeG78mVQaguB33MIsca6tJJUao30W3I_GJfdpw7UEOsLvK5oz5jLvlA
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NDcwMzI2MCwiZXhwIjoxNzU0Nzg5NjYwfQ.AKrIZC2kl0TR6egG043_xfnKccG_QCnkMRtYOW1qqsFgocqR_9bSDTQ6cPEZCmw7CP3t2FuAs4bYXqloqHW7mQ
+
+### GET logout user
+POST {{podcast}}/api/auth/logout
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NDcwNDA2MSwiZXhwIjoxNzU0NzkwNDYxfQ.NuvYfEIkgya9qYLz8tN-ebYksW67qnyZNnxJUi7y9nuZ6uIQWkcbbKeY2JoU_Fzx8PP1U57K8uvefzEHpH-s4Q
+
+### GET
+GET {{podcast}}/api/podcasts
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NDc5MzY0OSwiZXhwIjoxNzU0ODgwMDQ5fQ.03ReTjAkqGOoxxLAskhmobEz085iKGDkK3uQMKjzAgBbFGpV5Gz-HtwZXXOS8WzriLcmrIxYq3AT_DuS-H-Q8g
+
+
+### GET
+POST {{podcast}}/api/podcasts/subscribe
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc1NTM5ODM2NSwiZXhwIjoxNzU1NDg0NzY1fQ.GgdMugEDmubgS9ZPaF17e6uufGuTd1-JWkeebqwjBLysgEFj9rSchNmK8Kxm_fGaorg0qKUjE2OC2lC_n-VivA
+
+{
+"rssUrl":"https://anchor.fm/s/108621f0c/podcast/rss"
+}
